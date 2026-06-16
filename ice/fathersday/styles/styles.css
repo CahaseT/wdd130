@@ -1,0 +1,63 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+#wrapper {
+    width: 80%;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+
+h1 {
+    text-align: center;
+    color: navy;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+}
+
+section {
+    background-color: tan;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+h2 {
+    color: brown;
+}
+
+footer {
+    text-align: center;
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
+
+nav li:hover {
+    background-color: gold;
+    color: navy;
+    cursor: pointer;
+}
+
+section:hover {
+    background-color: lightyellow;
+}

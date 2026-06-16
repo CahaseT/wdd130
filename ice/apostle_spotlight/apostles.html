@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        /* Insert styles here */
+        body {
+            background-color: #E8ECED;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #card {
+            width: 700px;
+            height: 540px;
+            margin: 30px auto;
+            border: 5px solid black;
+            border-radius: 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: #073766
+        }
+
+        #card::before {
+            content: "";
+            position: absolute;
+            right: 50px;
+            top: 120px;
+            width: 170px;
+            height: 170px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 50%;
+        }
+
+        #card::after {
+            content: "";
+            position: absolute;
+            right: 80px;
+            bottom: -20px;
+            width: 450px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.20);
+            border-radius: 50%;
+        }
+
+        .christus {
+            position: absolute;
+            left: -55px;
+            bottom: -5px;
+            height: 520px;
+            z-index: 1;
+        }
+
+        h1 {
+            color: white;
+            font-size: 32px;
+            font-weight: normal;
+            margin: 12px 0 8px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        h2 {
+            color: white;
+            font-size: 22px;
+            font-weight: normal;
+            margin: 10px 0 12px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .first-presidency {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            margin-left: 120px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .first-presidency img {
+            width: 100px;
+            height: 100px;
+            border: 6px solid white;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .first-presidency img:hover {
+            border-color: #83bbff;
+            transform: scale(1.1);
+        }
+
+        .apostles {
+            width: 410px;
+            margin-left: 250px;
+            display: grid;
+            grid-template-columns: repeat(4, 80px);
+            gap: 22px 22px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .apostles img {
+            width: 70px;
+            height: 70px;
+            border: 5px solid white;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .apostles img:hover {
+            border-color: #ffca57;
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Insert HTML elements here -->
+    <div id="card">
+
+        <img class="christus" src="images/christus.webp" alt="Statue of Jesus Christ">
+
+        <h1>First Presidency</h1>
+
+        <section class="first-presidency">
+            <img src="images/eyring.webp" alt="President Eyring">
+            <img src="images/oaks.webp" alt="President Oaks">
+            <img src="images/christofferson.webp" alt="President Christofferson">
+        </section>
+        
+        <h2>Quorum of the Twelve Apostles</h2>
+
+        <section class="apostles">
+            <img src="images/anderson.webp" alt="Elder Andersen">
+            <img src="images/bednar.webp" alt="Elder Bednar">
+            <img src="images/causse.webp" alt="Elder Causse">
+            <img src="images/cook.webp" alt="Elder Cook">
+
+            <img src="images/gilbert.webp" alt="Elder Gilbert">
+            <img src="images/gong.webp" alt="Elder Gong">
+            <img src="images/kearon.webp" alt="Elder Kearon">
+            <img src="images/rasband.webp" alt="Elder Rasband">
+
+            <img src="images/renlund.webp" alt="Elder Renlund">
+            <img src="images/soares.webp" alt="Elder Soares">
+            <img src="images/stevenson.webp" alt="Elder Stevenson">
+            <img src="images/uchtdorf.webp" alt="Elder Uchtdorf">
+        </section>
+
+    </div>
+</body>
+</html>
